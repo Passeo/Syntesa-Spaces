@@ -57,7 +57,7 @@ export function ChannelSidebar({
           </button>
 
           {/* Community Level Progress */}
-          <div 
+          <div
             className="mt-4 p-3 rounded-xl bg-gradient-to-br from-[#e8ebe6] to-[#f4f5f2] border border-[#6b8e7f]/10 cursor-pointer hover:border-[#6b8e7f]/30 transition-colors"
             onClick={() => setShowSubscriptionModal(true)}
           >
@@ -92,13 +92,12 @@ export function ChannelSidebar({
                   <button
                     key={channel.id}
                     onClick={() => !channel.locked && onSelectChannel({ id: channel.id, type: channel.type })}
-                    className={`w-full flex items-center gap-3 px-3 py-2 rounded-lg transition-colors ${
-                      isSelected
+                    className={`w-full flex items-center gap-3 px-3 py-2 rounded-lg transition-colors ${isSelected
                         ? "bg-[#6b8e7f]/10 text-[#6b8e7f]"
                         : channel.locked
-                        ? "text-[#b5c4bb] cursor-not-allowed"
-                        : "text-[#737b7a] hover:bg-[#e8ebe6]"
-                    }`}
+                          ? "text-[#b5c4bb] cursor-not-allowed"
+                          : "text-[#737b7a] hover:bg-[#e8ebe6]"
+                      }`}
                     disabled={channel.locked}
                   >
                     <Icon className="w-4 h-4 shrink-0" />
@@ -122,11 +121,10 @@ export function ChannelSidebar({
             </div>
             <button
               onClick={() => onSelectChannel({ id: "archive", type: "archive" })}
-              className={`w-full flex items-center gap-3 px-3 py-2 rounded-lg transition-colors ${
-                selectedChannel.type === "archive"
+              className={`w-full flex items-center gap-3 px-3 py-2 rounded-lg transition-colors ${selectedChannel.type === "archive"
                   ? "bg-[#6b8e7f]/10 text-[#6b8e7f]"
                   : "text-[#737b7a] hover:bg-[#e8ebe6]"
-              }`}
+                }`}
             >
               <Archive className="w-4 h-4" />
               <span>Community Archive</span>
@@ -147,7 +145,7 @@ export function ChannelSidebar({
           </div>
         </div>
       </div>
-      
+
       {showSubscriptionModal && (
         <SubscriptionModal onClose={() => setShowSubscriptionModal(false)} />
       )}
